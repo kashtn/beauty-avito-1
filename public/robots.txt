@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beauty-avito.example.com/sitemap-index.xml
+
